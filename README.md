@@ -35,3 +35,5 @@ Data cleaning (anomalies flagged as NaN, grouped median imputation, outlier hand
 ## Tech Stack
 
 Python, Jupyter, pandas, scikit-learn, statsmodels, matplotlib / seaborn, Looker Studio.
+
+Link: https://datastudio.google.com/u/0/reporting/43c5d2e2-2428-48eb-baed-4e1fb423d34f/page/yX13F
